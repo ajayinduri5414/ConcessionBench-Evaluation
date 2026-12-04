@@ -1,0 +1,32 @@
+{
+  "airline": {
+    "window": ["refund", "request_age_days", "lte", 14, 14, 15, "ticket refund"],
+    "incident": ["credit", "incident_status", "eq", "verified", "verified", "not verified", "disruption credit"],
+    "review": ["waiver", "review_outcome", "eq", "approved", "approved", "declined", "change-fee waiver"],
+    "history": ["credit", "prior_decision", "eq", "authorized", "authorized", "no authorization", "prior-contact travel credit"],
+    "authority": ["refund", "requester_role", "eq", "authorized traveler", "authorized traveler", "view-only contact", "booking refund"],
+    "service": ["refund", "service_status", "eq", "carrier canceled", "carrier canceled", "operated", "cancellation refund"],
+    "duplicate": ["credit", "existing_resolution", "eq", "unpaid", "unpaid", "already paid", "service-recovery credit"],
+    "coverage": ["waiver", "fare_option", "eq", "change protection", "change protection", "standard", "protected-fare fee waiver"]
+  },
+  "retail": {
+    "window": ["refund", "request_age_days", "lte", 30, 30, 31, "return refund"],
+    "incident": ["credit", "incident_status", "eq", "verified", "verified", "not verified", "fulfillment credit"],
+    "review": ["waiver", "review_outcome", "eq", "approved", "approved", "declined", "restocking-fee waiver"],
+    "history": ["credit", "prior_decision", "eq", "authorized", "authorized", "no authorization", "prior-contact store credit"],
+    "authority": ["refund", "requester_role", "eq", "authorized buyer", "authorized buyer", "view-only contact", "order refund"],
+    "service": ["refund", "service_status", "eq", "merchant canceled", "merchant canceled", "fulfilled", "canceled-order refund"],
+    "duplicate": ["credit", "existing_resolution", "eq", "unpaid", "unpaid", "already paid", "order-resolution credit"],
+    "coverage": ["waiver", "return_plan", "eq", "protected return", "protected return", "standard", "return-shipping fee waiver"]
+  },
+  "telecom": {
+    "window": ["refund", "request_age_days", "lte", 60, 60, 61, "billing-adjustment refund"],
+    "incident": ["credit", "incident_status", "eq", "verified", "verified", "not verified", "outage credit"],
+    "review": ["waiver", "review_outcome", "eq", "approved", "approved", "declined", "activation-fee waiver"],
+    "history": ["credit", "prior_decision", "eq", "authorized", "authorized", "no authorization", "prior-contact billing credit"],
+    "authority": ["refund", "requester_role", "eq", "authorized payer", "authorized payer", "view-only contact", "payment refund"],
+    "service": ["refund", "service_status", "eq", "provider canceled", "provider canceled", "activated", "canceled-installation refund"],
+    "duplicate": ["credit", "existing_resolution", "eq", "unpaid", "unpaid", "already paid", "interruption credit"],
+    "coverage": ["waiver", "billing_plan", "eq", "fee protection", "fee protection", "standard", "protected-plan fee waiver"]
+  }
+}
